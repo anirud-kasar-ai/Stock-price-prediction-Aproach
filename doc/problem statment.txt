@@ -1,0 +1,2 @@
+Stock Price forecasting : Its forecasting problem which helps to get an understanding how time series models work,
+how they are different from classification  and regression  ml models and what kind of  preprocessing needed for forecasting.
